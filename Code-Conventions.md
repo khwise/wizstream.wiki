@@ -1,5 +1,3 @@
-# Code Convention
-
 1. Naming Rule
 
 1.1. Class
